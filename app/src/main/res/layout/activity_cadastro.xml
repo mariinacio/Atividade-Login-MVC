@@ -2,13 +2,13 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/cadastro"
+    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#BAA1F0"
     android:orientation="vertical"
     android:padding="16dp"
-    tools:context=".view.LoginActivity">
+    tools:context=".view.CadastroActivity">
 
     <TextView
         android:layout_width="match_parent"
@@ -49,15 +49,6 @@
         android:hint="Senha"
         android:inputType="textPassword"
         android:padding="10sp" />
-
-    <Button
-        android:id="@+id/entrar"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="20dp"
-        android:padding="10sp"
-        android:text="Já tenho conta"
-        android:textColor="#FFFFFF" />
 
     <Button
         android:id="@+id/cadastrar"
